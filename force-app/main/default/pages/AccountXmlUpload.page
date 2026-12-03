@@ -1,0 +1,16 @@
+<apex:page controller="xmldff">
+    <apex:form>
+        <apex:pageMessages />
+        <apex:pageBlock title="Upload Accounts XML">
+            <apex:pageBlockButtons location="bottom">
+                <apex:commandButton value="Upload & Insert" action="{!callme}" />
+            </apex:pageBlockButtons>
+            <apex:pageBlockSection columns="1">
+                <apex:pageBlockSectionItem>
+                    <apex:outputLabel value="Select XML File" for="fileInput" />
+                    <apex:inputFile id="fileInput" value="{!xmlFile}" accept=".txt,.xml" />
+                </apex:pageBlockSectionItem>
+            </apex:pageBlockSection>
+        </apex:pageBlock>
+    </apex:form>
+</apex:page>
